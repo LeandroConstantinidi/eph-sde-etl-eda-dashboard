@@ -1,0 +1,20 @@
+Resumen de hallazgos del EDA
+============================================================
+
+Unidad territorial: AGLOMERADO 18 — Santiago del Estero - La Banda.
+Los ingresos se interpretan como nominales.
+La correlación es exploratoria y no implica causalidad.
+
+Comparación entre primer y último período:
+
+- Tasa de actividad: 52.7% → 46.1% (baja 6.7 puntos porcentuales).
+- Tasa de empleo: 52.2% → 45.8% (baja 6.4 puntos porcentuales).
+- Tasa de desocupación: 1.0% → 0.6% (baja 0.3 puntos porcentuales).
+- Tasa de inactividad: 47.3% → 53.9% (sube 6.7 puntos porcentuales).
+- No respuesta de ingresos: 0.9% → 1.8% (sube 0.9 puntos porcentuales).
+- Ingreso promedio ponderado nominal: $68,035 → $789,090 (sube $721,055).
+
+Advertencia metodológica:
+- Las columnas operativas de desempeño de encuestadores requieren una base interna de la DGEyC.
+- Los valores de no respuesta operativa de hogares no deben interpretarse como reales si aparecen todos en cero.
+- La informalidad no se imputa si aparece como no disponible en algunos períodos.

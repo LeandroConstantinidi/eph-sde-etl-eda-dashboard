@@ -1,0 +1,4 @@
+﻿validacion,resultado,interpretacion
+tasa_actividad + tasa_inactividad,0.0,"Debe aproximarse a 100. Es control lógico, no hallazgo causal."
+aglomerado,[18],Para este proyecto debería ser solo 18.
+nulos_tasa_informalidad,3,No se imputan. Se conservan como no disponibles.

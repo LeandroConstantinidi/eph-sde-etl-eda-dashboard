@@ -1,0 +1,21 @@
+# Entorno virtual
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Archivos generados durante la ejecución
+logs/
+datos_eph/
+
+# Variables privadas y credenciales
+.env
+.streamlit/secrets.toml
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store

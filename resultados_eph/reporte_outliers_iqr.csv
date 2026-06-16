@@ -1,0 +1,10 @@
+﻿columna,q1,q3,iqr,limite_inferior,limite_superior,outliers_iqr,criterio
+tasa_actividad,48.75,52.15,3.4,43.65,57.25,0,IQR exploratorio; no se eliminan automáticamente.
+tasa_empleo,47.98,51.21,3.23,43.14,56.04,0,IQR exploratorio; no se eliminan automáticamente.
+tasa_desocupacion,0.88,1.55,0.66,-0.11,2.55,0,IQR exploratorio; no se eliminan automáticamente.
+tasa_informalidad,54.39,55.92,1.53,52.1,58.22,1,IQR exploratorio; no se eliminan automáticamente.
+tasa_inactividad,47.85,51.25,3.4,42.75,56.35,0,IQR exploratorio; no se eliminan automáticamente.
+tasa_no_respuesta_ingresos_ocupados,1.08,3.22,2.14,-2.13,6.42,0,IQR exploratorio; no se eliminan automáticamente.
+ingreso_promedio_observado,115632.75,509855.25,394222.5,-475701.0,1101189.0,0,IQR exploratorio; no se eliminan automáticamente.
+ingreso_mediano_observado,95000.0,462500.0,367500.0,-456250.0,1013750.0,0,IQR exploratorio; no se eliminan automáticamente.
+ingreso_promedio_ponderado_observado,120159.0,524134.5,403975.5,-485804.25,1130097.75,0,IQR exploratorio; no se eliminan automáticamente.
